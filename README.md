@@ -5,6 +5,8 @@
 [![Twitter Badge](https://img.shields.io/badge/-Twitter-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/LPGomes_Oficial)](https://twitter.com/LPGomes_Oficial)
 
 ### Sobre Mim
-👨‍🎓 &nbsp;Curso Análise e Desenvolvimento de Sistemas na FACIT. 
-<br/> 👨🏼‍🏫 Possuo certificação/experiência nas seguintes linguagens de programação; Python, Flutter, Dart.
-<br/> 💬 Curto tecnologia, games (Don't Starve Together, Legends of Runeterra) e seriados no Netflix.
+👨‍🎓  Tecnólogo em Análise e Desenvolvimento de Sistemas
+<br/> 👨‍🏫  Pós-Graduado em Inteligência Artificial pelo Instituto Libano
+<br/> 💻  Experiência nas linguagens: Python, Flutter, Dart
+<br/> 🎮  Apreciador de jogos como Don't Starve Together e Legends of Runeterra
+<br/> 👨‍🔬  Interesse em Tecnologia, Programação e Inteligência Artificial
