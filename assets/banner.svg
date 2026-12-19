@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Luis Paulo Gomes — Consultoria Tech">
+  <style>
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .slide { animation: slide 7s linear infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+    @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-120px); } }
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1200" height="300" fill="#141512"/>
+  <g opacity="0.16" stroke="#f8f8f2" stroke-width="1">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+    <path d="M120 0V300M300 0V300M480 0V300M660 0V300M840 0V300M1020 0V300"/>
+  </g>
+  <g class="slide" opacity="0.5">
+    <rect x="1240" y="52" width="90" height="6" fill="#c8f542"/>
+    <rect x="1080" y="232" width="60" height="6" fill="#c8f542"/>
+  </g>
+  <!-- LP monogram (approved logo geometry, scaled) -->
+  <g transform="translate(72,62) scale(2.75)">
+    <rect width="64" height="64" fill="#1d1e1a"/>
+    <path fill="#f8f8f2" d="M8 10h7v38h13v7H8z"/>
+    <path fill="#f8f8f2" d="M25 10h31v28H32v6h-7z"/>
+    <rect x="32" y="17" width="17" height="14" fill="#141512"/>
+    <rect class="pulse" x="37.5" y="21" width="6" height="6" fill="#c8f542"/>
+  </g>
+  <text x="300" y="128" font-size="58" font-weight="700" fill="#f8f8f2" letter-spacing="-1">Luis Paulo Gomes</text>
+  <text x="303" y="172" font-size="27" fill="#c8f542" font-weight="600">Consultoria Tech</text>
+  <text x="303" y="212" font-size="21" fill="#b9bab2">Sistemas sob medida · Dashboards · Automações · Agente WhatsApp</text>
+  <rect x="303" y="232" width="64" height="5" fill="#c8f542"/>
+</svg>

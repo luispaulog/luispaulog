@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Luis Paulo Gomes">
+  <rect width="64" height="64" fill="#141512"/>
+  <path fill="#f8f8f2" d="M8 10h7v38h13v7H8z"/>
+  <path fill="#f8f8f2" d="M25 10h31v28H32v6h-7z"/>
+  <rect x="32" y="17" width="17" height="14" fill="#141512"/>
+  <rect x="37.5" y="21" width="6" height="6" fill="#c8f542"/>
+</svg>
