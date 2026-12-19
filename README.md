@@ -6,8 +6,6 @@
 
 [![Falar no WhatsApp](https://img.shields.io/badge/Falar_no_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5563992774254)
 [![Site](https://img.shields.io/badge/luispaulogomes.com.br-141512?style=for-the-badge&logo=googlechrome&logoColor=c8f542)](https://luispaulogomes.com.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-141512?style=for-the-badge&logo=linkedin&logoColor=c8f542)](https://www.linkedin.com/in/luispaulogomes/)
-[![Instagram](https://img.shields.io/badge/@lpgomes__oficial-141512?style=for-the-badge&logo=instagram&logoColor=c8f542)](https://instagram.com/lpgomes_oficial)
 [![E-mail](https://img.shields.io/badge/contato@luispaulogomes.com.br-141512?style=for-the-badge&logo=gmail&logoColor=c8f542)](mailto:contato@luispaulogomes.com.br)
 
 </div>
