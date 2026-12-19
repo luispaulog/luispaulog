@@ -44,11 +44,3 @@ Sou **Luis Paulo Gomes**, consultor de tecnologia em **Araguaína/TO**. Construo
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-<div align="center">
-
-### Quer tirar sua operação da planilha?
-
-[![Chamar no WhatsApp](https://img.shields.io/badge/Chamar_no_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5563992774254)
-
-</div>
